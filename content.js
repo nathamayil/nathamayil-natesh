@@ -16,7 +16,7 @@ window.CONTENT = {
   cv: null, // e.g. "Nathamayil-CV.pdf": set a file name to show Download CV buttons
 
   // Visitor analytics (cookieless, via GoatCounter). Use YOUR code, not the previous owner's. null = no analytics.
-  goatcounter: null,
+  goatcounter: natnat07,
   links: [
     { label: "GitHub", url: "https://github.com/nathamayil" },
   { label: "LinkedIn", url: "https://in.linkedin.com/in/nathamayil-natesh" },
